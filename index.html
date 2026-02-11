@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersigil Designs - Retro HTML Magic for Your Digital Realms</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header>
+        <div class="sigil-header">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <h1 class="site-title">CYBERSIGIL DESIGNS</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="products.html">PRODUCTS</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="visitor-counter">
+            <p>Visitors: <span id="counter">00001</span></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to Cybersigil Designs</h2>
+            <p>Retro HTML Magic for Your Digital Realms</p>
+            <marquee behavior="scroll" direction="left" class="retro-marquee">
+                Everskies Widgets | Tumblr Themes | Neocities/Nekoweb Themes | Cyber Sigils | Digital Mysticism
+            </marquee>
+            <div class="under-construction">
+                <p>★ UNDER CONSTRUCTION ★</p>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <h3>FEATURED PRODUCTS</h3>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="sigil-border">
+                        <img src="https://placehold.co/200x150/1a1a1a/ffffff?text=Everskies+Layout" alt="Gothic Fog Everskies Layout">
+                        <h4>Gothic Fog Everskies Layout</h4>
+                        <p>$10.00</p>
+                        <button class="buy-btn" data-product-id="everskies-gothic-fog">BUY NOW</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="sigil-border">
+                        <img src="https://placehold.co/200x150/1a1a1a/ffffff?text=Tumblr+Theme" alt="Y2K Sigil Tumblr Theme">
+                        <h4>Y2K Sigil Tumblr Theme</h4>
+                        <p>$15.00</p>
+                        <button class="buy-btn" data-product-id="tumblr-y2k-sigil">BUY NOW</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="sigil-border">
+                        <img src="https://placehold.co/200x150/1a1a1a/ffffff?text=Nekoweb+Widget" alt="Cybersigil Nekoweb Widget Pack">
+                        <h4>Cybersigil Nekoweb Widget Pack</h4>
+                        <p>$8.00</p>
+                        <button class="buy-btn" data-product-id="neko-cyber-widget">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="guestbook-link">
+            <a href="#">Sign Our Guestbook</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="sigil-footer">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <p>&copy; 2026 Cybersigil Designs. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">TUMBLR</a> | <a href="#">NEOCITIES</a> | <a href="#">GITHUB</a>
+        </div>
+        <div class="webring">
+            <p>Webring Member: <a href="#">Previous</a> | <a href="#">Next</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize visitor counter
+        document.addEventListener('DOMContentLoaded', function() {
+            const counterElement = document.getElementById('counter');
+            if (counterElement) {
+                // In a real implementation, this would fetch from a server
+                // For now, we'll simulate with a random number
+                const count = Math.floor(Math.random() * 100000).toString().padStart(5, '0');
+                counterElement.textContent = count;
+            }
+        });
+    </script>
+</body>
+</html>

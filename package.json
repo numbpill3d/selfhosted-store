@@ -1,0 +1,28 @@
+{
+  "name": "cybersigil-designs",
+  "version": "1.0.0",
+  "description": "A retro HTML e-commerce site for selling digital HTML-based products",
+  "main": "index.html",
+  "scripts": {
+    "start": "netlify dev",
+    "build": "echo 'Build completed'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "retro",
+    "html",
+    "ecommerce",
+    "stripe",
+    "serverless",
+    "cyberpunk",
+    "gothic"
+  ],
+  "author": "Cybersigil Designs",
+  "license": "MIT",
+  "dependencies": {
+    "stripe": "^13.0.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^16.0.0"
+  }
+}

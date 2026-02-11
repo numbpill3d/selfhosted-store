@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Cybersigil Designs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header>
+        <div class="sigil-header">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <h1 class="site-title">CYBERSIGIL DESIGNS</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="products.html">PRODUCTS</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="visitor-counter">
+            <p>Visitors: <span id="counter">00001</span></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="error-content">
+            <div class="sigil-maze">
+                <h2>ERROR 404</h2>
+                <p>You have wandered into the foggy depths of the digital forest...</p>
+                <p>The page you seek does not exist in this realm.</p>
+                
+                <div class="sigil-maze-container">
+                    <svg class="sigil-maze-svg" viewBox="0 0 200 200">
+                        <!-- Creating a maze-like pattern with sigils -->
+                        <path d="M20,20 H60 Q70,20 70,30 V60 Q70,70 60,70 H30 Q20,70 20,60 Z" stroke="#ff0000" fill="none" stroke-width="2"/>
+                        <path d="M100,20 H140 Q150,20 150,30 V60 Q150,70 140,70 H110 Q100,70 100,60 Z" stroke="#ff0000" fill="none" stroke-width="2"/>
+                        <path d="M20,100 H60 Q70,100 70,110 V140 Q70,150 60,150 H30 Q20,150 20,140 Z" stroke="#ff0000" fill="none" stroke-width="2"/>
+                        <path d="M100,100 H140 Q150,100 150,110 V140 Q150,150 140,150 H110 Q100,150 100,140 Z" stroke="#ff0000" fill="none" stroke-width="2"/>
+                        
+                        <!-- Connecting paths -->
+                        <line x1="70" y1="50" x2="100" y2="50" stroke="#ff0000" stroke-width="2"/>
+                        <line x1="50" y1="70" x2="50" y2="100" stroke="#ff0000" stroke-width="2"/>
+                        <line x1="150" y1="50" x2="150" y2="100" stroke="#ff0000" stroke-width="2"/>
+                        <line x1="70" y1="130" x2="100" y2="130" stroke="#ff0000" stroke-width="2"/>
+                    </svg>
+                </div>
+                
+                <div class="return-home">
+                    <p>Return to the <a href="index.html">safety of our homepage</a>, traveler.</p>
+                </div>
+            </div>
+        </section>
+        
+        <div class="guestbook-link">
+            <a href="#">Sign Our Guestbook</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="sigil-footer">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <p>&copy; 2026 Cybersigil Designs. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">TUMBLR</a> | <a href="#">NEOCITIES</a> | <a href="#">GITHUB</a>
+        </div>
+        <div class="webring">
+            <p>Webring Member: <a href="#">Previous</a> | <a href="#">Next</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize visitor counter
+        document.addEventListener('DOMContentLoaded', function() {
+            const counterElement = document.getElementById('counter');
+            if (counterElement) {
+                // In a real implementation, this would fetch from a server
+                // For now, we'll simulate with a random number
+                const count = Math.floor(Math.random() * 100000).toString().padStart(5, '0');
+                counterElement.textContent = count;
+            }
+        });
+    </script>
+</body>
+</html>

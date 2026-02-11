@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Cybersigil Designs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="fog-overlay"></div>
+    
+    <header>
+        <div class="sigil-header">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <h1 class="site-title">CYBERSIGIL DESIGNS</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="products.html">PRODUCTS</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="visitor-counter">
+            <p>Visitors: <span id="counter">00001</span></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="thank-you-content">
+            <div class="sigil-border-large">
+                <h2>THANK YOU FOR YOUR PURCHASE!</h2>
+                
+                <div class="purchase-success">
+                    <svg class="success-sigil" viewBox="0 0 100 100">
+                        <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#00ff00" fill="none" stroke-width="3"/>
+                        <circle cx="50" cy="50" r="10" stroke="#00ff00" fill="none" stroke-width="3"/>
+                    </svg>
+                    <p>Your order has been processed successfully.</p>
+                </div>
+                
+                <div class="download-section">
+                    <h3>YOUR DIGITAL DOWNLOAD</h3>
+                    <p>Please click the link below to download your purchased item:</p>
+                    <a href="#" class="download-link">DOWNLOAD YOUR FILES NOW</a>
+                    <p class="download-note">Note: This download link will expire in 24 hours. Please save your files in a secure location.</p>
+                </div>
+                
+                <div class="email-confirmation">
+                    <p>A confirmation email with your download link has been sent to your email address.</p>
+                </div>
+                
+                <div class="continue-shopping">
+                    <p>Continue exploring our <a href="products.html">digital products</a> or visit our <a href="index.html">homepage</a>.</p>
+                </div>
+            </div>
+        </section>
+        
+        <div class="guestbook-link">
+            <a href="#">Sign Our Guestbook</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="sigil-footer">
+            <svg class="cyber-sigil" viewBox="0 0 100 100">
+                <path d="M20,50 Q50,20 80,50 T50,80 Q20,50 50,20" stroke="#ff0000" fill="none" stroke-width="2"/>
+                <circle cx="50" cy="50" r="10" stroke="#ff0000" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+        <p>&copy; 2026 Cybersigil Designs. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">TUMBLR</a> | <a href="#">NEOCITIES</a> | <a href="#">GITHUB</a>
+        </div>
+        <div class="webring">
+            <p>Webring Member: <a href="#">Previous</a> | <a href="#">Next</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize visitor counter
+        document.addEventListener('DOMContentLoaded', function() {
+            const counterElement = document.getElementById('counter');
+            if (counterElement) {
+                // In a real implementation, this would fetch from a server
+                // For now, we'll simulate with a random number
+                const count = Math.floor(Math.random() * 100000).toString().padStart(5, '0');
+                counterElement.textContent = count;
+            }
+        });
+    </script>
+</body>
+</html>
